@@ -1,4 +1,4 @@
-# 第一个Activiti实例, 源码见: https://github.com/zhouweixin/activiti-demo-1
+# 第一个Activiti实例__[activiti-demo-1](https://github.com/zhouweixin/activiti-demo-1)__
 
 ### 1. 下载activiti6, 地址: https://www.activiti.org/
 ### 2. 创建一个空的java项目, 名称为activiti-demo-1, 往项目添加以下文件夹
