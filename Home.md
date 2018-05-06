@@ -1,6 +1,4 @@
-# 
-***
-工作流引擎 Activiti6 - [实例01代码](https://github.com/zhouweixin/activiti-demo-1)
+## 工作流引擎Activiti6 - [实例01代码](https://github.com/zhouweixin/activiti-demo-1)
 
 ### 1. 下载activiti6, 地址: https://www.activiti.org/
 ### 2. 创建一个空的java项目, 名称为activiti-demo-1, 往项目添加以下文件夹
